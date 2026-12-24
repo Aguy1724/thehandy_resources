@@ -26,6 +26,8 @@ https://www.reddit.com/r/theHandy/
 As simple as it comes. The remote control
 - Handy Looper: https://handylooper.pages.dev/
   - Loops 
+- [Handy2 Looper](https://github.com/HardOnTech/HardOnToys/tree/main/apps/handy2-looper) (Android, Handy2)
+  - Draw a motion with your thumb and lift to loop it over Bluetooth. Save up to ten loops and shuffle between them. Open source. No prebuilt APK yet.
 - Handy Feeling: https://www.handyfeeling.com/
   - Official service from The Handy
 - [Handy Feeling Remote](https://www.handyfeeling.com/remote)
